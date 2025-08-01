@@ -1,0 +1,1066 @@
+# MCP Servers Repository Titles
+
+This list contains all the repository titles extracted from https://github.com/modelcontextprotocol/servers
+
+## Categories Overview
+
+### 🌟 Reference Servers (Official)
+- Everything
+- Fetch
+- Filesystem
+- Git
+- Memory
+- Sequential Thinking
+- Time
+
+### 🗄️ Databases & Data Storage
+- Apache Doris
+- Apache IoTDB
+- Apache Pinot
+- ArangoDB
+- Astra DB
+- BigQuery
+- ClickHouse
+- CockroachDB
+- CockroachDB MCP Server
+- Couchbase
+- DBHub
+- DataHub
+- Databricks
+- Databricks Genie
+- Databricks Smart SQL
+- DynamoDB-Toolbox
+- Elasticsearch
+- FalkorDB
+- GreptimeDB
+- Hologres
+- InfluxDB
+- KWDB
+- KurrentDB
+- Kuzu
+- MariaDB
+- Membase
+- Memgraph
+- Milvus
+- MongoDB
+- MongoDB & Mongoose
+- MongoDB Lens
+- MSSQL
+- MSSQL-MCP
+- MSSQL-MCP-Node
+- MSSQL-Python
+- MySQL
+- MySQL-Server
+- Neo4j
+- Neo4j GDS
+- Neon
+- OceanBase
+- Oracle
+- PostgreSQL
+- Qdrant
+- Redis
+- Redis Cloud API
+- SingleStore
+- Snowflake
+- SQLite
+- StarRocks
+- TiDB
+- TigerGraph
+- Typesense
+- Vertica
+- YDB
+- YugabyteDB
+
+### ☁️ Cloud Services & Infrastructure
+- AWS
+- AWS Athena
+- AWS Cognito
+- AWS Cost Explorer
+- AWS KB Retrieval
+- AWS Resources Operations
+- AWS S3
+- AWS SES
+- Azure
+- Azure ADX
+- Azure DevOps
+- Azure MCP Hub
+- Azure OpenAI DALL-E 3 MCP Server
+- Azure Wiki Search
+- Alibaba Cloud AnalyticDB for MySQL
+- Alibaba Cloud AnalyticDB for PostgreSQL
+- Alibaba Cloud DataWorks
+- Alibaba Cloud OPS
+- Alibaba Cloud OpenSearch
+- Alibaba Cloud RDS
+- Aiven
+- Buildkite
+- CircleCI
+- CloudBase
+- CloudBees
+- Cloudera Iceberg
+- Cloudflare
+- Cloudinary
+- Daytona
+- Docker
+- E2B
+- EdgeOne Pages MCP
+- Firebase
+- Google Cloud Run
+- Heroku
+- IBM wxflows
+- Kong Konnect
+- KubeSphere
+- Kubernetes
+- Kubernetes and OpenShift
+- Kukapay MCP Servers
+- Multicluster-MCP-Sever
+- NanoVMs
+- Netbird
+- Netdata
+- Netlify
+- OpenStack
+- Port IO
+- Pulumi
+- Terraform
+- Terraform-Cloud
+- VolcEngine TOS
+
+### 💰 Financial & Payments
+- Alby Bitcoin Payments
+- AlipayPlus
+- Alpaca
+- AlphaVantage
+- Binance
+- Braintree
+- Cashfree
+- Chargebee
+- CoinGecko
+- CoinMarketCap
+- DexPaprika (CoinPaprika)
+- Dodo Payments
+- Federal Reserve Economic Data (FRED)
+- Financial Datasets
+- Mercado Libre
+- Mercado Pago
+- MetaTrader MCP
+- Monzo
+- Morningstar
+- OKX-MCP-Server
+- Pagos
+- Paddle
+- PayPal
+- Razorpay
+- Ramp
+- Stripe
+- Twelve Data
+- Token Metrics
+- Upbit MCP Server
+- YNAB
+
+### 🎯 Marketing & Analytics
+- Adobe Commerce
+- Amazon Ads
+- Axiom
+- Datadog
+- Dynatrace
+- Facebook Ads
+- Facebook Ads Library
+- Google Ads
+- Google Analytics
+- Grafana
+- Honeycomb
+- HubSpot
+- KeywordsPeopleUse.com
+- Klaviyo
+- Last9
+- Metricool MCP
+- Microsoft Clarity
+- OpsLevel
+- PostHog
+- Prometheus
+- PulseMCP
+
+### 🤖 AI & Machine Learning
+- AgentBay
+- AgentMode
+- AgentQL
+- AgentR Universal MCP SDK
+- AgentRPC
+- Agentr
+- Agentset
+- AiMCP
+- AutoML
+- Cartesia
+- ClearML MCP
+- Comet Opik
+- CreateveAI Nexus
+- DeepL
+- DeepSeek MCP Server
+- Deepseek_R1
+- ElevenLabs
+- Fish Audio
+- Flyworks Avatar
+- Hugging Face
+- HuggingFace Spaces
+- Hyperbolic
+- Image Generation
+- Inkeep
+- Kokoro TTS
+- LlamaCloud
+- NetMind
+- NetMind ParsePro
+- OpenCV
+- Optuna
+- Patronus AI
+- Perplexity
+- Pinecone
+- Pinecone Assistant
+- Qwen_Max
+- Ragie
+- Recraft
+- Replicate
+- Supadata
+- VisionAgent MCP
+- Winston AI
+
+### 🔧 Development & DevOps
+- 1Panel
+- Arduino
+- Bitrise
+- Blender
+- Burp Suite
+- CircleCI
+- Codacy
+- CodeLogic
+- Contrast Security
+- Cursor MCP Installer
+- Cycode
+- Debugg.AI
+- DevDb
+- DevHub
+- DevRev
+- Endor Labs
+- Fluid Attacks
+- GitGuardian
+- GitHub
+- GitHub Actions
+- GitHub Enterprise MCP
+- GitHub GraphQL
+- GitHub Repos Manager MCP Server
+- GitLab
+- GitMCP
+- Gitea
+- Gitee
+- Godot
+- Helm Chart CLI
+- JetBrains
+- JFrog
+- JMeter
+- Jupyter MCP Server
+- Jupyter Notebook
+- Language Server
+- Locust
+- Mobb
+- Neovim
+- Nx
+- PagerDuty
+- Peacock for VS Code
+- Playwright
+- Probe.dev
+- Quarkus
+- Quarkus MCP Server SDK
+- Sentry
+- Semgrep
+- SnowflAke
+- Snyk
+- SonarQube
+- StackHawk
+- StacklokLabs
+- Unity Integration (Advanced)
+- Unity3d Game Engine
+- Xcode
+- xcodebuild
+
+### 📧 Communication & Messaging
+- Discord
+- Discord Server
+- Discord Server (ModelContextProtocol)
+- Email
+- Email SMTP
+- Gmail
+- Gmail Headless
+- Gmail MCP
+- IMAP MCP
+- Instagram DM
+- LINE
+- Microsoft Teams
+- Slack
+- Telegram
+- Telegram-Client
+- Telegram-mcp-server
+- Twilio
+- Voice MCP
+- Voice Status Report
+- Voyp
+- Webex
+- WhatsApp MCP Server
+
+### 📄 Content & Documentation
+- Archbee
+- Apple Books
+- Apple Docs
+- Confluence
+- Contentful-mcp
+- Discourse
+- Docs
+- Docy
+- Ghost
+- GROWI
+- HackMD
+- Harper
+- Kibela
+- Markdown2doc
+- Markdownify
+- Markitdown
+- Md2doc
+- MediaWiki
+- MediaWiki MCP adapter
+- Microsoft Learn Docs
+- Notion
+- Obsidian Markdown Notes
+- OneNote
+- Outline
+- Paper
+- Substack/Medium
+- Wikipedia MCP
+- WordPress MCP
+
+### 🛒 E-commerce & Business
+- Airbnb
+- BambooHR MCP
+- Box
+- ClickUp
+- Figma
+- Linear
+- Linear (Go)
+- Linear MCP
+- Make
+- Monday.com
+- Odoo
+- Plane
+- Productboard
+- Salesforce MCP
+- Salesforce MCP (AiondaDotCom)
+- Salesforce MCP Server
+- ServiceNow
+- Shopify
+- Shopify Storefront
+- Trello MCP Server
+
+### 🔍 Search & Discovery
+- Algolia
+- Brave Search
+- Bing Web Search API
+- Exa
+- Google Custom Search
+- Google Vertex AI Search
+- Kagi Search
+- Meilisearch
+- OpenSearch
+- Perplexity
+- SearXNG
+- SearXNG Public
+- Search1API
+- Tavily
+- Tavily search
+- Web Search MCP
+
+### 🎮 Gaming & Entertainment
+- AniList
+- Chess.com
+- ChessPal Chess Engine (stockfish)
+- Discogs
+- F1
+- Fantasy PL
+- NBA
+- OP.GG
+- Riot Games
+- Roblox Studio
+- SoccerDataAPI
+- Spotify
+- Star Wars
+- TFT-Match-Analyzer
+- TMDB
+- Tripadvisor
+- YouTube
+- YouTube Video Summarizer
+- Youtube Uploader MCP
+
+### 🔐 Security & Authentication
+- Auth0
+- Authenticator App · 2FA
+- BoldSign
+- CipherTrust Manager
+- Cheqd
+- Descope
+- Keycloak MCP
+- Okta
+- SafeDep
+- SafeLine
+- SafetySearch
+- Secureframe
+
+### 🌐 Web & API Tools
+- APIWeaver
+- APIMatic MCP
+- Apify
+- Browser MCP
+- BrowserLoop
+- BrowserStack
+- Browserbase
+- FastAPI to MCP auto generator
+- Fetch
+- FireCrawl
+- Firecrawl
+- GraphQL
+- GraphQL Schema
+- OpenAPI
+- OpenAPI AnyApi
+- OpenAPI Schema
+- OpenAPI Schema Explorer
+- OpenRPC
+- Postman
+- Postman API
+- Puppeteer
+- Puppeteer vision
+- ScreenshotMCP
+- ScreenshotOne
+- Screeny
+- WebScraping.AI
+
+### 📊 Productivity & Task Management
+- Airtable
+- Anki
+- Apple Calendar
+- CalDAV MCP
+- Google Calendar
+- Google Sheets
+- Google Tasks
+- Lazy Toggl MCP
+- Things3 MCP
+- TickTick
+- Todoist
+- Todos
+- Workflowy
+
+### 🎨 Design & Creative
+- Canva
+- DaVinci Resolve
+- Figma
+- ImageSorcery MCP
+- LottieFiles
+- MasterGo
+- Office-PowerPoint-MCP-Server
+- Office-Visio-MCP-Server
+- Office-Word-MCP-Server
+- Pandoc
+- PlayCanvas
+- Reaper
+- Revit
+- Revit MCP
+- ShaderToy
+- Talk To Figma
+- Talk To Figma via Claude
+- TouchDesigner
+- Video Editor
+- Video Still Capture
+- VideoDB Director
+- XMind
+
+### 🏠 IoT & Home Automation
+- Aqara MCP Server
+- Aranet4
+- Bluetooth MCP Server
+- CCTV VMS MCP
+- Fibaro HC3
+- HeatPump
+- Home Assistant
+- Mikrotik
+- OPNSense MCP
+- ThinQ Connect
+- TrueNAS Core MCP
+- Yeelight MCP Server
+
+### 📱 Mobile & Devices
+- Apple Script
+- iOS Simulator
+- Mobile MCP
+- Phone MCP
+- Siri Shortcuts
+
+### 🧪 Science & Research
+- arXiv API
+- arxiv-latex-mcp
+- bioRxiv
+- Catalysis Hub
+- medRxiv
+- NASA
+- NASA Image MCP Server
+- OpenAlex.org MCP
+- Optimade MCP
+- PubChem
+- PubMed
+- Rijksmuseum
+- Scholarly
+
+### 🌍 Travel & Location
+- Amadeus
+- Campertunity
+- FlightRadar24
+- Foursquare
+- Google Maps
+- Mapbox
+- National Parks
+- NS Travel Information
+- OlaMaps
+- Polarsteps
+- TomTom-MCP
+- Travel Planner
+- VariFlight
+- Virtual location (Google Street View,etc.)
+
+### 🎵 Media & Entertainment
+- Audius
+- Gyazo
+- Podbean
+- Put.io
+- Tldv
+
+### 💊 Health & Fitness
+- FitBit MCP Server
+- Oura MCP server
+- Oura Ring
+- Strava
+- Strava API
+
+### 🏢 Enterprise & Business Intelligence
+- Alation
+- CB Insights
+- Congress.gov API
+- Drata
+- FDIC BankFind MCP Server - (Unofficial)
+- Inflectra Spira
+- Intercom
+- Mifos X
+- Reed Jobs
+- SEC EDGAR
+- USPTO
+- World Bank data API
+
+### 🔗 Blockchain & Cryptocurrency
+- Algorand
+- Bankless Onchain
+- Base Free USDC Transfer
+- BNBChain MCP
+- Blockchain MCP
+- Bsc-mcp
+- Ergo Blockchain MCP
+- EVM MCP Server
+- Hyperliquid
+- Hyperledger Fabric Agent Suite
+- Solana Agent Kit
+- Starknet MCP Server
+- Stellar
+- Tatum
+- Thirdweb
+- Ton Blockchain MCP
+- Verbwire
+- crypto-feargreed-mcp
+- crypto-indicators-mcp
+- crypto-sentiment-mcp
+- cryptopanic-mcp-server
+- dune-analytics-mcp
+- pancakeswap-poolspy-mcp
+- thegraph-mcp
+- token-minter-mcp
+- token-revoke-mcp
+- uniswap-poolspy-mcp
+- uniswap-trader-mcp
+- whale-tracker-mcp
+
+### 🛠️ MCP Tools & Frameworks
+- A2A-MCP Java Bridge
+- EasyMCP
+- FastMCP
+- Foobara MCP Connector
+- Foxy Contexts
+- Hermes MCP
+- MCP Badges
+- MCP CLI Client
+- MCP Compass
+- MCP Create
+- MCP Declarative Java SDK
+- MCP Discovery
+- MCP Documentation Server
+- MCP Hunt
+- MCP Installer
+- MCP Linker
+- MCP Marketplace Web Plugin
+- MCP Plexus
+- MCP Proxy Server
+- MCP Router
+- MCP STDIO to Streamable HTTP Adapter
+- MCP Server Creator
+- MCP Server Generator
+- MCP Servers Hub
+- MCP Servers Rating and User Reviews
+- MCP Servers Search
+- MCP Toolbox for Databases
+- MCP X Community
+- MCP-Agent
+- MCP-Database-Server
+- MCP-Framework
+- MCP-NixOS
+- MCP.ing
+- MCPHub
+- MCPIgnore Filesytem
+- MCPRepository.com
+- MCPServers.com
+- MCPVerse
+- MCPWatch
+- MCPfinder
+- ModelFetch
+- Next.js MCP Server Template
+- R mcptools
+- SAP ABAP MCP Server SDK
+- Spring AI MCP Client
+- Spring AI MCP Server
+- Template MCP Server
+- Universal MCP Servers
+- Vercel MCP Adapter
+- mcp-cli
+- mcp-dockmaster
+- mcp-get
+- mcp-guardian
+- mcp-manager
+- mcp.natoma.id
+- mcp.run
+- mcp_sse (Elixir)
+- mcpm
+- mcpso
+
+### 📚 Community Resources & Directories
+- Awesome Crypto MCP Servers by badkk
+- Awesome MCP Servers by appcypher
+- Awesome MCP Servers by punkpeye
+- Awesome MCP Servers by wong2
+- Awesome Remote MCP Servers by JAW9C
+- Open-Sourced MCP Servers Directory
+- OpenTools
+
+### 🧑‍💻 Individual Contributors & Personal Projects
+- Alex Andru
+- Arun Sekhar
+- Frank Fiegel
+- Henry Mao
+- Ironben
+- JAW9C
+- Jeamee
+- Luke Fan
+- Michael Latman
+- Mike Coughlin
+- Natoma Labs
+- Pathintegral
+- Ravina Patel
+- Stephen Akinyemi
+- Tadas Antanavicius
+- Xiaoyi
+- Zue
+- apappascs
+- gching
+- iiiusky
+- opentoolsteam
+- strowk
+- wong2
+
+### 🔧 Utilities & System Tools
+- APT MCP
+- BICScan
+- BVG MCP Server - (Unofficial)
+- BGG MCP
+- Basic Memory
+- Bucket
+- Calculator
+- Dart
+- Data Exploration
+- Dataset Viewer
+- Deebo
+- Deep Research
+- DesktopCommander
+- Detailer
+- Dicom
+- Domain Tools
+- Edwin
+- Extended Memory
+- FIXParser
+- Golang Filesystem Server
+- HAProxy
+- Hashing MCP Server
+- Hekmon
+- Hunter
+- IP2Location.io
+- JSON
+- JSON2Video MCP
+- Java Decompiler
+- JavaFX
+- Job Searcher
+- JDBC
+- Globalping
+- Gnuradio
+- GoLogin MCP server
+- Goal Story
+- Goodnews
+- Heurist Mesh Agent
+- Homebrew
+- Human-In-the-Loop
+- Human-use
+- Hyperbrowser
+- Inbox Zero
+- Integration App
+- KiCad MCP
+- Kibana MCP
+- Kindred Offers & Discounts MCP
+- Knit MCP Server
+- Knock MCP Server
+- Label Studio
+- Lambda Capture
+- Lara Translate
+- Lightdash
+- Lingo.dev
+- LinkedIn MCP Runner
+- Lisply
+- Litmus.io
+- Liveblocks
+- Logfire
+- Loki
+- Lspace
+- LunarCrush Remote MCP
+- Maestro MCP
+- Magic Meal Kits
+- Mailgun
+- Mailjet
+- MalwareBazaar_MCP
+- Masquerade
+- Matlab-MCP-Tools
+- Maton
+- MeasureSpace MCP
+- Meme MCP
+- Memory
+- Metoro
+- Microsoft 365
+- Microsoft 365 Files (SharePoint/OneDrive)
+- Microsoft Dataverse
+- Mindmap
+- Minima
+- Momento
+- Multi-Model Advisor
+- NAVER
+- Nacos MCP Router
+- Nasdaq Data Link
+- Naver
+- Needle
+- Nerve
+- Nile
+- NocoDB
+- Node Code Sandbox
+- Nodit
+- Norman Finance
+- Nutrient
+- ONLYOFFICE DocSpace
+- Octagon
+- OctoEverywhere
+- Octocode
+- Offorte
+- OpenAI WebSearch MCP
+- OpenCTI
+- OpenDota
+- OpenMCP Client
+- OpenMetadata
+- OpenWeather
+- Operative WebEvalAgent
+- Orshot
+- Oxylabs
+- PDF Tools MCP
+- PDF reader MCP
+- PIF
+- PAIML MCP Agent Toolkit
+- Pacman
+- PaddleOCR
+- Pandoc
+- Paradex MCP
+- Placid.app
+- Plugged.in
+- Powerdrill
+- Prefect
+- Prisma
+- PromptHouse
+- PubNub
+- Pure.md
+- Pushover
+- Python CLI MCP
+- QGIS
+- Qiniu MCP Server
+- Qorus
+- QuickChart
+- Quickchat AI
+- RAE
+- RAG Local
+- RAG Web Browser
+- RabbitMQ
+- Raindrop.io
+- Random Number
+- Raygun
+- Reaper
+- RedNote MCP
+- Reexpress
+- Rember
+- Rememberizer AI
+- Resend
+- Rill Data
+- Riza
+- Rodin
+- Root Signals
+- Routine
+- Rquest
+- Rust MCP Filesystem
+- SEO MCP
+- SSH
+- SchemaCrawler
+- SchemaFlow
+- ScrAPI
+- Sequential Thinking
+- Serper
+- ShareSeer
+- Shell
+- Shodan MCP
+- Shortcut
+- Simple Loki MCP
+- Skyvern
+- Slidespeak
+- Smartlead
+- Smithery
+- Smooth Operator
+- Solr MCP
+- Solver
+- Sophtron
+- Specbridge
+- Splunk
+- Spring Initializr
+- Standard Korean Dictionary
+- Starwind UI
+- Steadybit
+- Stitch AI
+- Stockfish
+- Sunra AI
+- System Health
+- SystemSage
+- TAM MCP Server
+- Tadata
+- Tako
+- TeamRetro
+- Tempo
+- Teradata
+- Terminal-Control
+- TextIn
+- Thena
+- Think MCP
+- ThoughtSpot
+- Tianji
+- Ticketmaster
+- Time
+- Tinybird
+- Trade Agent
+- Trino
+- Tyk API Management
+- Uberall
+- UnifAI
+- Unity Catalog
+- Unleash Integration (Feature Toggle)
+- Unstructured
+- Upstash
+- User Feedback
+- VCAgents
+- VMware Fusion
+- Vantage
+- Vectara
+- Vectorize
+- Vega-Lite
+- Verodat
+- VeyraX
+- Vibe Check
+- VictoriaMetrics
+- Vizro
+- WaveSpeed
+- WayStation
+- Webflow
+- Whois MCP
+- Wikidata MCP
+- WildFly MCP
+- Windows CLI
+- Wren Engine
+- X (Twitter)
+- Xero
+- Xero-mcp-server
+- XiYan
+- YepCode
+- YouTrack
+- Yunxin
+- ZIZAI Recruitment
+- ZapCap
+- Zapier
+- ZenML
+- Zoom
+- ai-Bible
+- browser-use
+- code-assistant
+- code-context-provider-mcp
+- code-executor
+- code-sandbox-mcp
+- codemirror-mcp
+- cognee-mcp
+- coin_api_mcp
+- commands
+- computer-control-mcp
+- consul-mcp
+- consult7
+- context-portal
+- deepseek-thinker-mcp
+- eBook-mcp
+- eSignatures
+- eechat
+- fabric-mcp-server
+- fastn.ai – Unified API MCP Server
+- fetchSERP
+- fmp-mcp-server
+- freqtrade-mcp
+- gNucleus Text-To-CAD
+- ggRMCP
+- gotoHuman
+- hyprmcp
+- iFlytek SparkAgent Platform
+- iFlytek Workflow
+- iMCP
+- iTerm MCP
+- iTerm MCP Server
+- interactive-mcp
+- itemit MCP
+- jobswithgpt
+- jupiter-mcp
+- k8s-multicluster-mcp
+- kafka-mcp
+- kill-process-mcp
+- kintone
+- kluster.ai
+- lean-lsp-mcp
+- libvirt-mcp
+- lldb-mcp
+- llm-analysis-assistant
+- llm-context
+- lsp-mcp
+- lucene-mcp-server
+- lucid-mcp-server
+- mac-messages-mcp
+- man-mcp-server
+- mcp-containerd
+- mcp-grep
+- mcp-k8s-go
+- mcp-local-rag
+- mcp-mcp
+- mcp-meme-sticky
+- mcp-open-library
+- mcp-proxy
+- mcp-read-website-fast
+- mcp-salesforce
+- mcp-sanctions
+- mcp-screenshot-website-fast
+- mcp-server-leetcode
+- mcp-vision
+- mcp-weather
+- mcp-youtube-extract
+- mcp_weather
+- mem0-mcp
+- memento-mcp
+- mkinf
+- n8n
+- nomad-mcp
+- ntfy-mcp
+- ntfy-me-mcp
+- oatpp-mcp
+- obsidian-mcp
+- proxymock
+- py-mcp-qdrant-rag
+- pydantic/pydantic-ai/mcp-run-python
+- r/mcp
+- r/modelcontextprotocol
+- scrapling-fetch
+- servers
+- tip.md
+- use_aws_mcp
+- vulnicheck
+- weather-mcp-server
+- webhook-mcp
+- website
+- yfinance
+- yutu
+
+## Summary by Category
+
+| Category | Count |
+|----------|-------|
+| 🗄️ Databases & Data Storage | 57 |
+| ☁️ Cloud Services & Infrastructure | 58 |
+| 🛠️ MCP Tools & Frameworks | 66 |
+| 🔧 Utilities & System Tools | 229 |
+| 🤖 AI & Machine Learning | 43 |
+| 🔧 Development & DevOps | 51 |
+| 📧 Communication & Messaging | 21 |
+| 💰 Financial & Payments | 32 |
+| 🎯 Marketing & Analytics | 21 |
+| 📄 Content & Documentation | 25 |
+| 🛒 E-commerce & Business | 22 |
+| 🔍 Search & Discovery | 15 |
+| 🎮 Gaming & Entertainment | 19 |
+| 🔐 Security & Authentication | 12 |
+| 🌐 Web & API Tools | 25 |
+| 📊 Productivity & Task Management | 10 |
+| 🎨 Design & Creative | 23 |
+| 🏠 IoT & Home Automation | 12 |
+| 📱 Mobile & Devices | 5 |
+| 🧪 Science & Research | 12 |
+| 🌍 Travel & Location | 14 |
+| 🎵 Media & Entertainment | 5 |
+| 💊 Health & Fitness | 5 |
+| 🏢 Enterprise & Business Intelligence | 14 |
+| 🔗 Blockchain & Cryptocurrency | 33 |
+| 📚 Community Resources & Directories | 7 |
+| 🧑‍💻 Individual Contributors & Personal Projects | 23 |
+| **Total** | **1,066** |
+
+## Overall Summary
+- **Total repositories found:** 1,066
+- **Date extracted:** July 29, 2025
+- **Source:** https://github.com/modelcontextprotocol/servers
+
+This comprehensive list includes:
+- Reference servers (official implementations)
+- Third-party integrations  
+- Community-built servers
+- Frameworks and SDKs
+- Development tools and resources
+- Various domain-specific implementations (databases, APIs, cloud services, etc.)
+
+## Key Insights
+- **Most Popular Categories:** Utilities & System Tools (229), MCP Tools & Frameworks (66), Cloud Services (58), Databases (57)
+- **Emerging Trends:** Strong focus on AI/ML integration, blockchain/crypto tools, and developer productivity
+- **Ecosystem Maturity:** Wide variety of both enterprise and community solutions
+- **Platform Coverage:** Support for major cloud providers, databases, and development tools

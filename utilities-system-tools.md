@@ -1,0 +1,356 @@
+# 🔧 Utilities & System Tools
+
+General utilities, system tools, and miscellaneous MCP servers for various specialized tasks.
+
+## Servers (229 total)
+
+- APT MCP
+- BICScan
+- BVG MCP Server - (Unofficial)
+- BGG MCP
+- Basic Memory
+- Bucket
+- Calculator
+- Dart
+- Data Exploration
+- Dataset Viewer
+- Deebo
+- Deep Research
+- DesktopCommander
+- Detailer
+- Dicom
+- Domain Tools
+- Edwin
+- Extended Memory
+- FIXParser
+- Golang Filesystem Server
+- HAProxy
+- Hashing MCP Server
+- Hekmon
+- Hunter
+- IP2Location.io
+- JSON
+- JSON2Video MCP
+- Java Decompiler
+- JavaFX
+- Job Searcher
+- JDBC
+- Globalping
+- Gnuradio
+- GoLogin MCP server
+- Goal Story
+- Goodnews
+- Heurist Mesh Agent
+- Homebrew
+- Human-In-the-Loop
+- Human-use
+- Hyperbrowser
+- Inbox Zero
+- Integration App
+- KiCad MCP
+- Kibana MCP
+- Kindred Offers & Discounts MCP
+- Knit MCP Server
+- Knock MCP Server
+- Label Studio
+- Lambda Capture
+- Lara Translate
+- Lightdash
+- Lingo.dev
+- LinkedIn MCP Runner
+- Lisply
+- Litmus.io
+- Liveblocks
+- Logfire
+- Loki
+- Lspace
+- LunarCrush Remote MCP
+- Maestro MCP
+- Magic Meal Kits
+- Mailgun
+- Mailjet
+- MalwareBazaar_MCP
+- Masquerade
+- Matlab-MCP-Tools
+- Maton
+- MeasureSpace MCP
+- Meme MCP
+- Memory
+- Metoro
+- Microsoft 365
+- Microsoft 365 Files (SharePoint/OneDrive)
+- Microsoft Dataverse
+- Mindmap
+- Minima
+- Momento
+- Multi-Model Advisor
+- NAVER
+- Nacos MCP Router
+- Nasdaq Data Link
+- Naver
+- Needle
+- Nerve
+- Nile
+- NocoDB
+- Node Code Sandbox
+- Nodit
+- Norman Finance
+- Nutrient
+- ONLYOFFICE DocSpace
+- Octagon
+- OctoEverywhere
+- Octocode
+- Offorte
+- OpenAI WebSearch MCP
+- OpenCTI
+- OpenDota
+- OpenMCP Client
+- OpenMetadata
+- OpenWeather
+- Operative WebEvalAgent
+- Orshot
+- Oxylabs
+- PDF Tools MCP
+- PDF reader MCP
+- PIF
+- PAIML MCP Agent Toolkit
+- Pacman
+- PaddleOCR
+- Pandoc
+- Paradex MCP
+- Placid.app
+- Plugged.in
+- Powerdrill
+- Prefect
+- Prisma
+- PromptHouse
+- PubNub
+- Pure.md
+- Pushover
+- Python CLI MCP
+- QGIS
+- Qiniu MCP Server
+- Qorus
+- QuickChart
+- Quickchat AI
+- RAE
+- RAG Local
+- RAG Web Browser
+- RabbitMQ
+- Raindrop.io
+- Random Number
+- Raygun
+- Reaper
+- RedNote MCP
+- Reexpress
+- Rember
+- Rememberizer AI
+- Resend
+- Rill Data
+- Riza
+- Rodin
+- Root Signals
+- Routine
+- Rquest
+- Rust MCP Filesystem
+- SEO MCP
+- SSH
+- SchemaCrawler
+- SchemaFlow
+- ScrAPI
+- Sequential Thinking
+- Serper
+- ShareSeer
+- Shell
+- Shodan MCP
+- Shortcut
+- Simple Loki MCP
+- Skyvern
+- Slidespeak
+- Smartlead
+- Smithery
+- Smooth Operator
+- Solr MCP
+- Solver
+- Sophtron
+- Specbridge
+- Splunk
+- Spring Initializr
+- Standard Korean Dictionary
+- Starwind UI
+- Steadybit
+- Stitch AI
+- Stockfish
+- Sunra AI
+- System Health
+- SystemSage
+- TAM MCP Server
+- Tadata
+- Tako
+- TeamRetro
+- Tempo
+- Teradata
+- Terminal-Control
+- TextIn
+- Thena
+- Think MCP
+- ThoughtSpot
+- Tianji
+- Ticketmaster
+- Time
+- Tinybird
+- Trade Agent
+- Trino
+- Tyk API Management
+- Uberall
+- UnifAI
+- Unity Catalog
+- Unleash Integration (Feature Toggle)
+- Unstructured
+- Upstash
+- User Feedback
+- VCAgents
+- VMware Fusion
+- Vantage
+- Vectara
+- Vectorize
+- Vega-Lite
+- Verodat
+- VeyraX
+- Vibe Check
+- VictoriaMetrics
+- Vizro
+- WaveSpeed
+- WayStation
+- Webflow
+- Whois MCP
+- Wikidata MCP
+- WildFly MCP
+- Windows CLI
+- Wren Engine
+- X (Twitter)
+- Xero
+- Xero-mcp-server
+- XiYan
+- YepCode
+- YouTrack
+- Yunxin
+- ZIZAI Recruitment
+- ZapCap
+- Zapier
+- ZenML
+- Zoom
+- ai-Bible
+- browser-use
+- code-assistant
+- code-context-provider-mcp
+- code-executor
+- code-sandbox-mcp
+- codemirror-mcp
+- cognee-mcp
+- coin_api_mcp
+- commands
+- computer-control-mcp
+- consul-mcp
+- consult7
+- context-portal
+- deepseek-thinker-mcp
+- eBook-mcp
+- eSignatures
+- eechat
+- fabric-mcp-server
+- fastn.ai – Unified API MCP Server
+- fetchSERP
+- fmp-mcp-server
+- freqtrade-mcp
+- gNucleus Text-To-CAD
+- ggRMCP
+- gotoHuman
+- hyprmcp
+- iFlytek SparkAgent Platform
+- iFlytek Workflow
+- iMCP
+- iTerm MCP
+- iTerm MCP Server
+- interactive-mcp
+- itemit MCP
+- jobswithgpt
+- jupiter-mcp
+- k8s-multicluster-mcp
+- kafka-mcp
+- kill-process-mcp
+- kintone
+- kluster.ai
+- lean-lsp-mcp
+- libvirt-mcp
+- lldb-mcp
+- llm-analysis-assistant
+- llm-context
+- lsp-mcp
+- lucene-mcp-server
+- lucid-mcp-server
+- mac-messages-mcp
+- man-mcp-server
+- mcp-containerd
+- mcp-grep
+- mcp-k8s-go
+- mcp-local-rag
+- mcp-mcp
+- mcp-meme-sticky
+- mcp-open-library
+- mcp-proxy
+- mcp-read-website-fast
+- mcp-salesforce
+- mcp-sanctions
+- mcp-screenshot-website-fast
+- mcp-server-leetcode
+- mcp-vision
+- mcp-weather
+- mcp-youtube-extract
+- mcp_weather
+- mem0-mcp
+- memento-mcp
+- mkinf
+- n8n
+- nomad-mcp
+- ntfy-mcp
+- ntfy-me-mcp
+- oatpp-mcp
+- obsidian-mcp
+- proxymock
+- py-mcp-qdrant-rag
+- pydantic/pydantic-ai/mcp-run-python
+- r/mcp
+- r/modelcontextprotocol
+- scrapling-fetch
+- servers
+- tip.md
+- use_aws_mcp
+- vulnicheck
+- weather-mcp-server
+- webhook-mcp
+- website
+- yfinance
+- yutu
+
+## Categories
+
+This large collection includes diverse utilities and tools:
+
+- **System Administration:** SSH, Terminal-Control, Windows CLI, HAProxy
+- **Package Managers:** APT MCP, Homebrew, Pacman  
+- **Data Processing:** JSON, PDF Tools, Data Exploration, Dataset Viewer
+- **Communication Tools:** Mailgun, Mailjet, PubNub
+- **Memory & Context:** Basic Memory, Extended Memory, Memory
+- **File Systems:** Golang Filesystem Server, Rust MCP Filesystem
+- **Security Tools:** Shodan MCP, vulnicheck, MalwareBazaar_MCP
+- **Weather Services:** OpenWeather, mcp-weather, weather-mcp-server
+- **Finance APIs:** yfinance, Nasdaq Data Link, Norman Finance
+- **Educational Tools:** Standard Korean Dictionary, ai-Bible
+- **Workflow Automation:** Zapier, n8n, YepCode
+- **Development Utilities:** Java Decompiler, Spring Initializr, code-executor
+- **Integration Platforms:** Microsoft 365, Zoom, X (Twitter)
+- **Specialized Tools:** Calculator, Random Number, Time, Stockfish
+
+---
+*Part of the MCP Servers collection - extracted from https://github.com/modelcontextprotocol/servers*
